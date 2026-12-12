@@ -1,6 +1,9 @@
 baseURL: https://example.org/
 locale: ko-kr
 title: Hoon의 개발일지
+cascade:
+  - params:
+      noindex: true
 params:
   subtitle: The Best Widgets on Earth
 imaging:
