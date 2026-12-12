@@ -1,0 +1,12 @@
+baseURL: https://example.org/
+locale: ko-kr
+theme:
+  - hextra
+title: Hoon의 개발일지
+params:
+  subtitle: The Best Widgets on Earth
+imaging:
+  resampleFilter: lanczos
+caches:
+  images:
+    dir: :cacheDir/images
