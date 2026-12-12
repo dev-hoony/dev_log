@@ -144,10 +144,10 @@ jobs:
         uses: actions/deploy-pages@v5
 
 caches:
-  assets:
-    dir: :assets/_gen
+  images:
+    dir: :resourceDir/_gen
     maxAge: -1
-  # images:
+  # assets:
   #   dir: :resourceDir/_gen
   #   maxAge: -1
   # getresource:
