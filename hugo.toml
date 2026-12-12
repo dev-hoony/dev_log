@@ -1,7 +1,7 @@
 baseURL = 'https://example.org/'
-locale = 'en-us'
-title = 'My New Hugo Project'
-theme = 'ananke'
+locale = 'ko-kr'
+title = 'Hoon의 개발일지'
+theme = 'hextra'
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
